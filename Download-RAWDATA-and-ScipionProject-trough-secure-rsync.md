@@ -32,13 +32,13 @@ We will send you a **Python** script.
 
 If an error appears or a password prompt occurs:
 
-   5.1 Ensure you’re running the script on the same machine/user from which you sent the ID.
+   ⚠️ **Warning**: Ensure you’re running the script on the same machine/user from which you sent the ID.
 
-   5.2 Confirm that port **2222** is open at your location for `hilbert-cuatro.cnb.csic.es`. Contact your IT team if necessary.
+   ⚠️ **Warning**: Confirm that port **2222** is open at your location for `hilbert-cuatro.cnb.csic.es`. Contact your IT team if necessary.
 
 ## 6. Tips
 
-   6.1 You can use an external HDD by plugging it into your machine and running the script.
+   💡 **Tip** You can use an external HDD by plugging it into your machine and running the script.
 
-   6.2 Reading the script, you will notice that it downloads **RAW-DATA** and the **Scipion Project** separately.
+   💡 **Tip** Reading the script, you will notice that it downloads **RAW-DATA** and the **Scipion Project** separately.
 
