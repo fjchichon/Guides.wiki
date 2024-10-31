@@ -1,0 +1,43 @@
+
+# User Guide for Starting Data Transfer
+
+We will need a file from the computer where you plan to store the data to initiate the data transfer.
+
+## 1. From a Linux or MAC machine, in the user’s home folder:
+
+   1.1 Send us the `id_rsa.pub` file via email (located in the `/home/user/.ssh` folder).
+
+   1.2 If the `.ssh` folder does not exist, run the following command:
+   
+  `ssh-keygen`
+
+## 2. Preparing the Transfer
+
+Once we receive your file, we’ll prepare the transfer on our end. You will be given access **ONLY** for your computer/user to connect to the `hilbert-cuatro.cnb.csic.es` server using `rsync` through port **2222** to your designated folder.
+
+## 3. Python Script Delivery
+
+We will send you a **Python** script.
+
+## 4. Executing the Script
+
+   4.1 Provide executable permissions to the script and run it.
+
+   `chmod +x script.py `
+   `./script.py `
+
+
+## 5. Troubleshooting
+
+If an error appears or a password prompt occurs:
+
+   5.1 Ensure you’re running the script on the same machine/user from which you sent the ID.
+
+   5.2 Confirm that port **2222** is open at your location for `hilbert-cuatro.cnb.csic.es`. Contact your IT team if necessary.
+
+## 6. Tips
+
+   6.1 You can use an external HDD by plugging it into your machine and running the script.
+
+   6.2 Reading the script, you will notice that it downloads **RAW-DATA** and the **Scipion Project** separately.
+
