@@ -18,7 +18,12 @@ Once we receive your file, we’ll prepare the transfer on our end. You will be 
 
 ## 3. Python Script Delivery
 
-We will send you a **Python** script.
+We will send you a **Python** script as this **_remoteTransfer_DATE_USER_ID.py_**. 
+
+📝 **Note**:  Normally, the script will be sent via link to avoid mail filters. 
+
+
+The script contains a recursive secure rsync `rsync --progress -rlktvvv --exclude tmp -e 'ssh -p 22' cryoem@hilbert-cuatro.cnb.csic.es:.`
 
 ## 4. Executing the Script
 
@@ -41,4 +46,8 @@ If an error appears or a password prompt occurs:
    💡 **Tip** You can use an external HDD by plugging it into your machine and running the script.
 
    💡 **Tip** Reading the script, you will notice that it downloads **RAW-DATA** and the **Scipion Project** separately.
+
+ > edit the script and add `--exclude data` if you only want to copy the Scipion Project
+
+ > edit the script and add `--exclude project` if you only want to copy the RawData
 
