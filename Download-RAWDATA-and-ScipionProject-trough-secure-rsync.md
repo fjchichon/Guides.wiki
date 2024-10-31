@@ -6,7 +6,8 @@ We will need a file from the computer where you plan to store the data to initia
 ## 1. From a Linux or MAC machine, in the user’s home folder:
 
    1.1 Send us the `id_rsa.pub` file via email (located in the `/home/user/.ssh` folder).
-⚠️ **Warning** it is a hidden folder `ls -la` will reveal the folder
+⚠️ **Warning** it is a hidden folder `ls -la` will reveal the folder.
+
    1.2 If the `.ssh` folder does not exist, run the following command:
    
   `ssh-keygen`
