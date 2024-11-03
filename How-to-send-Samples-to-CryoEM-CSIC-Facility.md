@@ -111,7 +111,7 @@ For samples prepared on vitrified grids, please follow these instructions carefu
 - ✅ Label the container and include documentation to **return the container** (dry shipper).
 
 ---
-## Location
+## 5. Location
 
 C/ Darwin nº 3  
 Centro Nacional de Biotecnología  
