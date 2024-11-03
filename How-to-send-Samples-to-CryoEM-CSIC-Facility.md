@@ -5,9 +5,6 @@
 
 
  
-> [!NOTE]
->  Users must take care of their delivery, both in the preparation, financing, and return of the container if necessary.
-
 
 > [!TIP]
 > Send enough samples for the previous negative staining process and vitrification. 
@@ -53,6 +50,10 @@ This guide provides the necessary steps to prepare samples at **room temperature
 > [!WARNING]
 > Ensure samples are **not in direct contact** with ice to avoid water contamination. Place samples in a sealed bag or waterproof container.
 
+> [!NOTE]
+>  Users must take care of their delivery, both in the preparation, financing, and return of the container if necessary.
+
+
 ### 2.2. Samples to be Shipped at -20°C (Dry Ice)
 
 - **Packaging**: Use a strong, insulated container (such as a styrofoam box) that can withstand dry ice temperatures.
@@ -68,6 +69,9 @@ This guide provides the necessary steps to prepare samples at **room temperature
 - **Tube Labels**: As with room temperature samples, clearly label each tube with the sample name, concentration, and any additional relevant details.
 - **Hazard Labels**: If the samples contain **chemical** or **biological hazards**, add appropriate labeling and hazard symbols.
 - **Documentation**: Include documentation specifying the temperature requirements (4°C or -20°C), and any handling instructions.
+
+> [!NOTE]
+>  Users must take care of their delivery, both in the preparation, financing, and return of the container if necessary.
 
 
 ## 3. Sending Vitrified Grids in a Dry Shipper
@@ -92,6 +96,10 @@ For samples prepared on vitrified grids, please follow these instructions carefu
 ### 3.2. Using the Dry Shipper
 
 - **Dry Shipper Preparation**: Ensure that the dry shipper is pre-cooled with liquid nitrogen and emptied of any remaining liquid before packing the grids to avoid contamination.
+
+> [!NOTE]
+> Users must take care of their delivery, both in the preparation, financing, and return of the container if necessary.
+
 - **GridBox Placement**: Secure the GridBox within the dry shipper, ensuring it is stable and will not shift during transit, pucks or tubes.
 - **Ventilation**: Make sure the dry shipper allows ventilation for gas release, preventing pressure buildup on the tube.
 
@@ -103,6 +111,7 @@ For samples prepared on vitrified grids, please follow these instructions carefu
 - **Container Labeling**: Mark the dry shipper as **Cryogenic Material** and include appropriate hazard labels for safe handling.
 - **Grid Details**: Include a printed copy of the grid conditions, including the layout diagram and any specific handling instructions.
 - **Temperature Requirements**: Clearly state that samples must remain at cryogenic temperatures to maintain integrity.
+
 
 ## 4. Summary Cheklist
 - ✅ Include Buffer for dilutions.
