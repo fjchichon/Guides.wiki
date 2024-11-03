@@ -1,6 +1,6 @@
 <h1>
   <img src="https://media.licdn.com/dms/image/v2/C560BAQEYiXmzp9T0WQ/company-logo_100_100/company-logo_100_100/0/1630585974365?e=1738800000&v=beta&t=6r7EUazWuK8G1xzeB9dIwtRkA8AoYO4OQ_FHevvqR4E" width="40" align="left">
-  Guide for Submitting Samples to the Cryo-Microscopy Service
+  Guide for Submitting Samples
 </h1>
 
 
