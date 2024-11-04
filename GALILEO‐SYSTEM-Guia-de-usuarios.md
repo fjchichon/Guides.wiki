@@ -1,7 +1,20 @@
 # Sistema Galileo - Guía para usuarios finales
 
-**Fecha:** 2024/10/30  
-**Autor:** Mikel Iceta @ CNB-CSIC  
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/69141aaa-4840-41fb-b4dd-699b90aea9aa" alt="image" width="200px">
+    </td>
+    <td>
+      <strong>Fecha:</strong> 2024/10/30<br>
+      <strong>Autor:</strong> Mikel Iceta @ CNB-CSIC
+    </td>
+  </tr>
+
+![image](https://github.com/user-attachments/assets/c0fe2e41-fec1-41b1-983d-827a1889854b)
+
+
+</table>
 
 ---
 
