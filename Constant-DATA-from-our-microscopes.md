@@ -20,6 +20,8 @@
 | 36,000        | 2.80  |
 | 28,000        | 3.70  |
 
+<a href="https://assets.thermofisher.cn/TFS-Assets/MSD/Datasheets/falcon-detector-datasheet-ds0371.pdf" target="_blank">Data Sheet - Falcon Detector</a>
+
 
 # JEM 1400 Flash
 | Parameter | Value       |
