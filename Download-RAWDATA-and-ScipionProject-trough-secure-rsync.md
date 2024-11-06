@@ -11,6 +11,8 @@ We will need a file from the computer where you plan to store the data to initia
    1.2 If the `.ssh` folder does not exist, run the following command:
    
   `ssh-keygen`
+> [!NOTE]
+> Please. Send the file attached. Copy and paste the text inside should create problems.
 
 ## 2. Preparing the Transfer
 
