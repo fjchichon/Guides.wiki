@@ -19,7 +19,9 @@
 | 45,000        | 2.29  |     0.94     |
 | 36,000        | 2.80  |     1.15     |
 | 28,000        | 3.70  |     1.51     |
-* = 3D calibrated pixelsize. 
+
+(*) = 3D calibrated pixelsize. 
+
 <a href="https://assets.thermofisher.cn/TFS-Assets/MSD/Datasheets/falcon-detector-datasheet-ds0371.pdf" target="_blank">Data Sheet - Falcon Detector</a>
 
 
