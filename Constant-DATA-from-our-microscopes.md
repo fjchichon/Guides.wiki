@@ -15,30 +15,20 @@
 | 120,000*      | 0.84  |     0.34     |
 | 92,000*       | 1.14  |     0.47     |
 | 73,000*       | 1.35  |     0.55     |
-| 57,000        | 1.81  |     0.74     |
-| 45,000        | 2.29  |     0.94     |
-| 36,000        | 2.80  |     1.15     |
-| 28,000        | 3.70  |     1.51     |
-| 22,000	| 4.845 |     1.98     |
-| 17,500	| 6.305 |     2.58     |
-| 13,500	| 7.899 |     3.24     |
-| 11,000	|  9.96 |     4.08     |
-| 8,500         | 12.92 |     5.29     |
-| 6,700         | 16.29 |     6.67     |
-| 5,300	        | 19.81 |     8.11     |
+| 57,000        | 1.789 |     0.74     |
+| 45,000        | 2.254 |     0.94     |
+| 36,000        | 2.853 |     1.15     |
+| 28,000        | 3.668 |     1.51     |
+| 22,000	| 4.649 |     1.98     |
+| 17,500	| 5.961 |     2.58     |
+| 13,500	| 7.532 |     3.24     |
+| 11,000	| 9.505 |     4.08     |
+| 8,500         | 12.32 |     5.29     |
+| 6,700         | 15.67 |     6.67     |
+| 5,300	        | 18.86 |     8.11     |
 
-
-
-
-
-
-
-
-
-
-
-
-(*) = 3D calibrated pixelsize. 
+Pixelsizes are calculated in SerialEM and could differ from EPU and Tomography Metadata.
+(*) = 3D refined pixelsize using Apoferritin reconstructions fitted in X-ray structure.
 
 <a href="https://assets.thermofisher.cn/TFS-Assets/MSD/Datasheets/falcon-detector-datasheet-ds0371.pdf" target="_blank">Data Sheet - Falcon Detector</a>
 
