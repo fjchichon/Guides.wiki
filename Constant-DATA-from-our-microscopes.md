@@ -28,6 +28,7 @@
 | 5,300	        | 18.86 |     8.11     |
 
 Pixelsizes are calculated in SerialEM and could differ from EPU and Tomography Metadata.
+
 (*) = 3D refined pixelsize using Apoferritin reconstructions fitted in X-ray structure.
 
 <a href="https://assets.thermofisher.cn/TFS-Assets/MSD/Datasheets/falcon-detector-datasheet-ds0371.pdf" target="_blank">Data Sheet - Falcon Detector</a>
