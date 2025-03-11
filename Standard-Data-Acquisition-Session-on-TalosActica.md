@@ -16,7 +16,7 @@ To use the grids on the cassette, the system must check the cassette position by
 
 ![image](https://github.com/user-attachments/assets/4748f974-b131-4b91-a41a-08c11e3877cc)
 
-# 3. Create the Session
+#3. Create the Session
 ## ATLAS Tab in EPU Software 
 The window should be open on the right screen
 ![image](https://github.com/user-attachments/assets/642bc932-155f-4d26-bea2-bf93ab965b73)
@@ -62,7 +62,7 @@ Click on START in the upper Part.
 At the end of the procedure, colours will appear
 ![image](https://github.com/user-attachments/assets/f2ca055e-f4a2-494c-9dff-0390ad1c7803)
 
-# 5. Start Acquisition Session.
+#5. Start Acquisition Session.
 1.- Go to EPU TAB and click on New Session
 ![image](https://github.com/user-attachments/assets/75be449f-51dc-4e58-8e45-a30cc92ce46b)
 
@@ -147,4 +147,78 @@ Click on Imaging
 ![image](https://github.com/user-attachments/assets/dafcec26-f8d1-4b78-b2a3-7c2a83c0b90e)
 
 Leave all and click OK
+
+4.- Check everything and click Apply
+
+![image](https://github.com/user-attachments/assets/25a80888-dd5f-4683-8674-f6343942a745)
+
+
+NEW menus will appear
+
+![image](https://github.com/user-attachments/assets/5c6c6789-1bc5-4162-b09d-3258d5ad796c)
+
+#6. Square Selection
+There are several filters to be used.
+
+![image](https://github.com/user-attachments/assets/62a1da9c-ece7-4317-95ff-602dc2408f6d)
+
+> [!TIP]
+> Select the first two distinct squares to set up the ice filter. then the rest.
+![image](https://github.com/user-attachments/assets/c8a4ad53-0425-4852-a833-887aa9ad1881)
+
+Click right and select squares
+
+> [!TIP]
+> click and Show and Change to modify the order and minimize stage movement
+
+![image](https://github.com/user-attachments/assets/5276d05f-53a6-40e7-9b45-d182d2770ed3)
+
+In change, click left one by one in your desired order.
+
+
+#6. Hole Selection
+Toolbar
+
+![image](https://github.com/user-attachments/assets/8cc39356-fe63-4611-ace0-d25ba2126219)
+
+
+Eucentrycity must be done. 
+
+> [!TIP]
+> Go to Stage in UI menu and move 10000 minus 
+![image](https://github.com/user-attachments/assets/6437764a-4107-4d97-a338-71742ee14007)
+
+1.- Move to the first square with Previus and NExt square icons. Visualize this on the down left part of the screen
+![image](https://github.com/user-attachments/assets/b86461c5-556a-4a3d-9a88-8a549a5690a3)
+
+2.- Click on Eucentricity.
+If everything works ok the image of the square will appear and the Z must be in green and around -100 +- 50
+
+3.- Mark and select holes
+Click on `Meassure and Hole Size` button. Zoom to the two rings 
+![image](https://github.com/user-attachments/assets/a2bd39ac-e804-4e43-bb50-938c8a482a11)
+![image](https://github.com/user-attachments/assets/837c2af9-6ea7-4975-b63e-25b06b0b7efd)
+
+Fit to the holes in orthogonal, not diagonal.
+
+> * Click on the `loupe` to find holes
+> * Click on `Remove hole close to gridBar`
+> * Click on `Next square` `Eucentricity`
+> * Click on  `Eucentricity`
+
+4.- Set up filters and run all
+> * Click on the `loupe` to find holes
+> * move red lines to fit the grey level of your desire
+
+![image](https://github.com/user-attachments/assets/db25a337-b312-4ce3-a5e1-b9b8b4fb71ea)
+
+ 
+![image](https://github.com/user-attachments/assets/7959686f-c328-4942-a798-73de3316ec0c)
+
+> [!TIP]
+> white area shows the grey level of the hole where the cursor is placed. Use it as a guide. 
+
+5.- Once Happy, click on `Prepare all Squares`
+It will take a while. After all was done, everything could be reviewed.
+
 
