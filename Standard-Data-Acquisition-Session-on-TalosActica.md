@@ -196,8 +196,8 @@ If everything works ok the image of the square will appear and the Z must be in 
 
 3.- Mark and select holes
 Click on `Meassure and Hole Size` button. Zoom to the two rings 
-![image](https://github.com/user-attachments/assets/a2bd39ac-e804-4e43-bb50-938c8a482a11)
-![image](https://github.com/user-attachments/assets/837c2af9-6ea7-4975-b63e-25b06b0b7efd)
+
+![image](https://github.com/user-attachments/assets/a2bd39ac-e804-4e43-bb50-938c8a482a11)![image](https://github.com/user-attachments/assets/837c2af9-6ea7-4975-b63e-25b06b0b7efd)
 
 Fit to the holes in orthogonal, not diagonal.
 
@@ -220,5 +220,40 @@ Fit to the holes in orthogonal, not diagonal.
 
 5.- Once Happy, click on `Prepare all Squares`
 It will take a while. After all was done, everything could be reviewed.
+> * Click on the `brush` to delete holes if needed.
 
+> [!TIP]
+> Ctrl, Shift and mouse will should allow you to use the brush in a faster way. Make it bigger and also invert the selection to add holes faster.
+
+
+6.- Template Definition
+> * Go to a hole you can distinguish, click right and `go to here` or `go to location` if is selected. This is crucial to detect if Image Shifts must be corrected. 
+![image](https://github.com/user-attachments/assets/a731c770-751b-4cd7-af07-dd6b417836ab)
+
+
+> * Select `Template Definition` in the menu panel.
+
+![image](https://github.com/user-attachments/assets/2124adc9-abce-4635-80e2-3f3616c2ccfe)
+
+> * Click on `Acquire`
+> * Click `Detect and center hole`
+
+![image](https://github.com/user-attachments/assets/d0c1521e-564f-4916-b30f-acc893bc8cf9)
+
+> [!Warning]
+> If the hole is not the one you choose. Then, Image Shift must be calibrated. 
+
+> * Click on `acquisition Area` to select areas. Those green areas can be moved to fit the hole. Square mark the FOV.
+> * Select, in the upper menu, the right focus dispersion to your sample and click on the two square to copy to all the areas.
+![image](https://github.com/user-attachments/assets/3f8d0f9f-91f2-434b-b105-7ef760b4445c)
+
+
+> * Click on the blue area (FOCUS) to select focus potions. Normally `After centering` and `Objective lenses`. Automatic positioning tents to work
+> * Select the Pink icon for `Drift Measurement Area`and let it fit the FOCUS AREA. Then select Every GridSauere and a threshold from 0.16 to 0.12
+
+![image](https://github.com/user-attachments/assets/7e488785-1586-44ed-935e-d4ef8361c300)
+
+You can always test shots on the `Template Execution` pannel menu 
+
+7.- Refine the Beam
 
