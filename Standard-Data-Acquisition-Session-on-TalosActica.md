@@ -1,4 +1,4 @@
-#1.  Waiting for the Cassette with you grids
+# 1.  Waiting for the Cassette with you grids
 
 ![image](https://github.com/user-attachments/assets/5bdd8e41-29d4-46a2-89f8-976f4b402a6f)
 
@@ -6,7 +6,7 @@
 > Temperatures must reach normal levels. Just Wait
 
 
-#2.  Inventory
+# 2.  Inventory
 To use the grids on the cassette, the system must check the cassette position by position. It takes 10 minutes. 
 
 ![image](https://github.com/user-attachments/assets/8d8e8373-9f1e-4886-bb47-b7d34e569e25)
@@ -20,21 +20,21 @@ To use the grids on the cassette, the system must check the cassette position by
 
 ![image](https://github.com/user-attachments/assets/4748f974-b131-4b91-a41a-08c11e3877cc)
 
-#3. Create the Session
-## ATLAS Tab in EPU Software 
+# 3. Create the Session
+Select the ATLAS Tab in EPU Software 
 The window should be open on the right screen
 ![image](https://github.com/user-attachments/assets/642bc932-155f-4d26-bea2-bf93ab965b73)
 
-1. Open Atlas Tab in EPU and open the Session Setup Menu
+## 3.1. Open Atlas Tab in EPU and open the Session Setup Menu
 ![image](https://github.com/user-attachments/assets/ec686a4f-1b6b-4881-919d-ddf38a1e8586)
 
-2. Click on the Newe Session button 
+## 3.2. Click on the Newe Session button 
 ![image](https://github.com/user-attachments/assets/bfa47370-405d-42a3-a363-958234a01215)
 
-3. Click on YES on the popup menu
+## 3.3. Click on YES on the popup menu
 ![image](https://github.com/user-attachments/assets/2f85f411-88f0-4161-abb1-9b0ab159db16)
 
-4. Select the Sesion NAME. 
+## 3.4. Select the Sesion NAME. 
 > [!WARNING]
 > IT IS CRUCIAL TO THE SYSTEM TO FOLLOW THE RULES. Follow this format only
 > If the folder doesn't match those rules it will be deleted in 5 days.
@@ -66,8 +66,8 @@ Click on START in the upper Part.
 At the end of the procedure, colours will appear
 ![image](https://github.com/user-attachments/assets/f2ca055e-f4a2-494c-9dff-0390ad1c7803)
 
-#5. Start Acquisition Session.
-1.- Go to EPU TAB and click on New Session
+# 5. Start Acquisition Session.
+## 5.1.- Go to EPU TAB and click on New Session
 ![image](https://github.com/user-attachments/assets/75be449f-51dc-4e58-8e45-a30cc92ce46b)
 
 > [!WARNING]
@@ -76,7 +76,7 @@ At the end of the procedure, colours will appear
 
 Unless you are sure about it, better to click NO and set up everything from the beginning
 
-2.- Name the session and select grid-type
+## 5.2.- Name the session and select grid-type
 
 ### Select the Sesion NAME. 
 > [!WARNING]
@@ -113,7 +113,7 @@ Unless you are sure about it, better to click NO and set up everything from the 
 ![image](https://github.com/user-attachments/assets/f6feb737-a3f5-464d-bbe3-fe22174ffadf)
 
 
-3.- Name CryoFlow Folder 
+# 6.- Name CryoFlow Folder 
 
 > [!NOTE]
 > Check if CryoFlow is selected (Down right icon corner)
@@ -124,14 +124,15 @@ Unless you are sure about it, better to click NO and set up everything from the 
 > [!NOTE]
 > Another window (CryoFlow webpage) will appear
 
-### Follow the rules. Otherwise, everything will be cumbersome.
-1.- FOLDER: Every user or project could have their own. Also, 
+> [!WARNING]
+> Follow the rules. Otherwise, everything will be cumbersome. 
+## 6.1.- FOLDER: Every user or project could have their own. Also, 
 DATA_USER_ID could be used. Just erase _DATA_#
 
 ![image](https://github.com/user-attachments/assets/5b45fccd-9df8-4720-a9be-d22416cd9f6f)
 Click OK
 
-2.- WORKFLOW
+## 6.2.- WORKFLOW
 Click on Single Particle with Processing
 
 ![image](https://github.com/user-attachments/assets/036b82b1-dcc9-4004-94ef-5873fec9e684)
@@ -145,14 +146,14 @@ Click OK
 
 ![image](https://github.com/user-attachments/assets/967b3109-f8b9-44c3-9aad-243f7a20fc2e)
 
-3.- IMAGING
+## 6.3.- IMAGING
 Click on Imaging
 
 ![image](https://github.com/user-attachments/assets/dafcec26-f8d1-4b78-b2a3-7c2a83c0b90e)
 
 Leave all and click OK
 
-4.- Check everything and click Apply
+## 6.4.- Check everything and click Apply
 
 ![image](https://github.com/user-attachments/assets/25a80888-dd5f-4683-8674-f6343942a745)
 
@@ -161,7 +162,7 @@ NEW menus will appear
 
 ![image](https://github.com/user-attachments/assets/5c6c6789-1bc5-4162-b09d-3258d5ad796c)
 
-#6. Square Selection
+# 7. Square Selection
 There are several filters to be used.
 
 ![image](https://github.com/user-attachments/assets/62a1da9c-ece7-4317-95ff-602dc2408f6d)
@@ -170,17 +171,17 @@ There are several filters to be used.
 > Select the first two distinct squares to set up the ice filter. then the rest.
 ![image](https://github.com/user-attachments/assets/c8a4ad53-0425-4852-a833-887aa9ad1881)
 
-Click right and select squares
+Click right and click on `select´ to add square to the list
 
 > [!TIP]
 > click and Show and Change to modify the order and minimize stage movement
 
 ![image](https://github.com/user-attachments/assets/5276d05f-53a6-40e7-9b45-d182d2770ed3)
 
-In change, click left one by one in your desired order.
+> [!TIP]
+> In change, click left one by one in your desired order.
 
-
-#6. Hole Selection
+# 8. Hole Selection
 Toolbar
 
 ![image](https://github.com/user-attachments/assets/8cc39356-fe63-4611-ace0-d25ba2126219)
@@ -192,25 +193,26 @@ Eucentrycity must be done.
 > Go to Stage in UI menu and move 10000 minus 
 ![image](https://github.com/user-attachments/assets/6437764a-4107-4d97-a338-71742ee14007)
 
-1.- Move to the first square with Previus and NExt square icons. Visualize this on the down left part of the screen
+## 8.1.- Move to the first square with Previus and NExt square icons. Visualize this on the down left part of the screen
 ![image](https://github.com/user-attachments/assets/b86461c5-556a-4a3d-9a88-8a549a5690a3)
 
-2.- Click on Eucentricity.
+## 8.2.- Click on Eucentricity.
 If everything works ok the image of the square will appear and the Z must be in green and around -100 +- 50
 
-3.- Mark and select holes
+## 8.3.- Mark and select holes
 Click on `Meassure and Hole Size` button. Zoom to the two rings 
 
 ![image](https://github.com/user-attachments/assets/a2bd39ac-e804-4e43-bb50-938c8a482a11)![image](https://github.com/user-attachments/assets/837c2af9-6ea7-4975-b63e-25b06b0b7efd)
 
-Fit to the holes in orthogonal, not diagonal.
+> [!WARNING]
+> Fit to the holes in orthogonal, not diagonal.
 
 > * Click on the `loupe` to find holes
 > * Click on `Remove hole close to gridBar`
 > * Click on `Next square` `Eucentricity`
 > * Click on  `Eucentricity`
 
-4.- Set up filters and run all
+## 8.4.- Set up filters and run all
 > * Click on the `loupe` to find holes
 > * move red lines to fit the grey level of your desire
 
@@ -222,7 +224,7 @@ Fit to the holes in orthogonal, not diagonal.
 > [!TIP]
 > white area shows the grey level of the hole where the cursor is placed. Use it as a guide. 
 
-5.- Once Happy, click on `Prepare all Squares`
+## 8.5.- Once Happy, click on `Prepare all Squares`
 It will take a while. After all was done, everything could be reviewed.
 > * Click on the `brush` to delete holes if needed.
 
@@ -230,17 +232,17 @@ It will take a while. After all was done, everything could be reviewed.
 > Ctrl, Shift and mouse will should allow you to use the brush in a faster way. Make it bigger and also invert the selection to add holes faster.
 
 
-6.- Template Definition
-> * Go to a hole you can distinguish, click right and `go to here` or `go to location` if is selected. This is crucial to detect if Image Shifts must be corrected. 
+# 9.- Template Definition
+## 9.1.- Go to a hole you can distinguish, click right and `go to here` or `go to location` if is selected. This is crucial to detect if Image Shifts must be corrected. 
 ![image](https://github.com/user-attachments/assets/a731c770-751b-4cd7-af07-dd6b417836ab)
 
 
-> * Select `Template Definition` in the menu panel.
+## 9.2.- Select `Template Definition` in the menu panel.
 
 ![image](https://github.com/user-attachments/assets/2124adc9-abce-4635-80e2-3f3616c2ccfe)
 
-> * Click on `Acquire`
-> * Click `Detect and center hole`
+## 9.3.- Click on `Acquire`
+## 9.4.- Click `Detect and center hole`
 
 ![image](https://github.com/user-attachments/assets/d0c1521e-564f-4916-b30f-acc893bc8cf9)
 
@@ -252,12 +254,12 @@ It will take a while. After all was done, everything could be reviewed.
 ![image](https://github.com/user-attachments/assets/3f8d0f9f-91f2-434b-b105-7ef760b4445c)
 
 
-> * Click on the blue area (FOCUS) to select focus potions. Normally `After centering` and `Objective lenses`. Automatic positioning tents to work
-> * Select the Pink icon for `Drift Measurement Area`and let it fit the FOCUS AREA. Then select Every GridSauere and a threshold from 0.16 to 0.12
+## 9.5.- Click on the blue area (FOCUS) to select focus potions. Normally `After centering` and `Objective lenses`. Automatic positioning tents to work
+## 9.6.- Select the Pink icon for `Drift Measurement Area`and let it fit the FOCUS AREA. Then select Every GridSauere and a threshold from 0.16 to 0.12
 
 ![image](https://github.com/user-attachments/assets/7e488785-1586-44ed-935e-d4ef8361c300)
 
 You can always test shots on the `Template Execution` pannel menu 
 
-7.- Refine the Beam
+# 10.- Refine the Beam
 
