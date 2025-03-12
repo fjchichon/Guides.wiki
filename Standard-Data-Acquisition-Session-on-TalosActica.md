@@ -14,6 +14,10 @@ To use the grids on the cassette, the system must check the cassette position by
 > [!NOTE]
 > You can stop the procedure if all your grids have been checked.
 
+> [!NOTE]
+> You can stop the procedure if all your grids have been checked.
+
+
 ![image](https://github.com/user-attachments/assets/4748f974-b131-4b91-a41a-08c11e3877cc)
 
 #3. Create the Session
