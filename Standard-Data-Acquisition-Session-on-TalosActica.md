@@ -43,12 +43,14 @@ The window should be open on the right screen
 > IT IS CRUCIAL TO THE SYSTEM TO FOLLOW THE RULES. Follow this format only
 > If the folder doesn't match those rules, it will be deleted in 5 days.
 
-### _DATE_: 2025_02_11
-### _USER-NAME_: User-Surname (Normal -)
-### _SESSION_ID_: 00000
-### ATLAS
-### link them with "_"
-## 2025_02_11_User-Surname_00000_ATLAS
+```
+DATE: 2025_02_11  
+USER-NAME: User-Surname (Normal -)  
+SESSION_ID: 00000  
+ATLAS  
+2025_02_11_User-Surname_00000_ATLAS
+```
+
 
 > [!Tip]
 > Copy the last project and modify the Date, USER, and ID. Be careful. 
@@ -98,13 +100,16 @@ Unless you are sure about it, it is better to click NO and set up everything fro
 > [!Important]
 > IT IS CRUCIAL TO THE SYSTEM TO FOLLOW THE RULES. Follow this format only
 > If the folder doesn't match those rules, it will be deleted in 5 days, or it will not be associated with ATLAS on folder in the Backup
-### DATE: 2025_02_11
-### USER-NAME: User-Surname (Normal -)
-### SESSION_ID: 00000
-### DATA
-### GRID#
-### link them with "_"
-## 2025_02_11_User-Surname_00000_DATA_#
+
+```
+DATE: 2025_02_11  
+USER-NAME: User-Surname (Normal -)  
+SESSION_ID: 00000  
+DATA  
+GridNumber = #
+2025_02_11_User-Surname_00000_DATA_1
+```
+
 
 > [!Tip]
 > Copy the name of the ATLAS Folder and change ATLAS to DATA. Be careful. 
