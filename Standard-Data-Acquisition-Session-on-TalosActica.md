@@ -1,6 +1,6 @@
 # 1.  Waiting for the Cassette with you grids
 
-![image](https://github.com/user-attachments/assets/5bdd8e41-29d4-46a2-89f8-976f4b402a6f)
+<img src="https://github.com/user-attachments/assets/5bdd8e41-29d4-46a2-89f8-976f4b402a6f" width="50%">
 
 > [!WARNING]
 > Temperatures must reach normal levels. Just Wait
