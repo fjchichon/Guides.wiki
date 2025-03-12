@@ -1,46 +1,51 @@
 # 1.  Waiting for the Cassette with you grids
 
-<img src="https://github.com/user-attachments/assets/5bdd8e41-29d4-46a2-89f8-976f4b402a6f" width="50%">
+The facility staff will insert the cassette with your samples in the microscope. The User Interface will show this
 
-> [!WARNING]
+<img src="https://github.com/user-attachments/assets/5bdd8e41-29d4-46a2-89f8-976f4b402a6f" width="40%">
+
+> [!Caution]
 > Temperatures must reach normal levels. Just Wait
 
+> [!Tip]
+> You can use this waiting time to write the grid labels and register the session on EMHUB system
 
 # 2.  Inventory
 To use the grids on the cassette, the system must check the cassette position by position. It takes 10 minutes. 
+Once the Docker temperature reaches -170 ºC. Click on ´Inventory´
 
-![image](https://github.com/user-attachments/assets/8d8e8373-9f1e-4886-bb47-b7d34e569e25)
-
-> [!NOTE]
-> You can stop the procedure if all your grids have been checked.
+<img src="https://github.com/user-attachments/assets/8d8e8373-9f1e-4886-bb47-b7d34e569e25" width="40%">
 
 > [!NOTE]
 > You can stop the procedure if all your grids have been checked.
-
 
 ![image](https://github.com/user-attachments/assets/4748f974-b131-4b91-a41a-08c11e3877cc)
+
 
 # 3. Create the Session
 Select the ATLAS Tab in EPU Software 
 The window should be open on the right screen
+
 ![image](https://github.com/user-attachments/assets/642bc932-155f-4d26-bea2-bf93ab965b73)
 
 ## 3.1. Open Atlas Tab in EPU and open the Session Setup Menu
-![image](https://github.com/user-attachments/assets/ec686a4f-1b6b-4881-919d-ddf38a1e8586)
+<img src="https://github.com/user-attachments/assets/ec686a4f-1b6b-4881-919d-ddf38a1e8586" width="40%">
 
-## 3.2. Click on the Newe Session button 
+## 3.2. Click on the `New Session` 
 ![image](https://github.com/user-attachments/assets/bfa47370-405d-42a3-a363-958234a01215)
 
 ## 3.3. Click on YES on the popup menu
 ![image](https://github.com/user-attachments/assets/2f85f411-88f0-4161-abb1-9b0ab159db16)
 
 ## 3.4. Select the Sesion NAME. 
-> [!WARNING]
+
+> [!Important]
 > IT IS CRUCIAL TO THE SYSTEM TO FOLLOW THE RULES. Follow this format only
-> If the folder doesn't match those rules it will be deleted in 5 days.
-### DATE: 2025_02_11
-### USER-NAME: User-Surname (Normal -)
-### SESSION_ID: 00000
+> If the folder doesn't match those rules, it will be deleted in 5 days.
+
+### _DATE_: 2025_02_11
+### _USER-NAME_: User-Surname (Normal -)
+### _SESSION_ID_: 00000
 ### ATLAS
 ### link them with "_"
 ## 2025_02_11_User-Surname_00000_ATLAS
@@ -55,33 +60,44 @@ Click on Apply. It will create the folder for you
 # 4. Screening.
 Several samples could be selected from this menu to acquire ATLAS. 
 
-![image](https://github.com/user-attachments/assets/0491afb7-7d45-4bd8-a004-11aa1a39bb0b)
+![image](https://github.com/user-attachments/assets/0491afb7-7d45-4bd8-a004-11aa1a39bb0b) 
+> * Green dot = grid is on the column
+> * tic = grid is selected for ATLAS Acquisition.
 
 Click on START in the upper Part.
+
 ![image](https://github.com/user-attachments/assets/a8ec7c6c-e647-4586-9ab8-9165626aacab)
 
 > [!Note]
-> If the sample is not in the column, the software will insert it. 
+> The software will insert the sample for you if it is not in the column.
 
-At the end of the procedure, colours will appear
-![image](https://github.com/user-attachments/assets/f2ca055e-f4a2-494c-9dff-0390ad1c7803)
+At the end of the procedure acquisition, colours will appear on the ATLAS. 
+
+<img src="https://github.com/user-attachments/assets/f2ca055e-f4a2-494c-9dff-0390ad1c7803" width="40%">
+
+> [!Note]
+> Colors are not always reproducible; they are randomly selected for each acquisition based on grey levels. Nevertheless, Cyan tends to be the thinner squares
 
 # 5. Start Acquisition Session.
 ## 5.1.- Go to EPU TAB and click on New Session
+
 ![image](https://github.com/user-attachments/assets/75be449f-51dc-4e58-8e45-a30cc92ce46b)
 
+A PopUp menu will appear
+
+![image](https://github.com/user-attachments/assets/4e8e8e20-039b-42a7-bb3c-af12140dd9d3)
+
 > [!WARNING]
->![image](https://github.com/user-attachments/assets/4e8e8e20-039b-42a7-bb3c-af12140dd9d3)
 > STOP AND THINK. Otherwise, you will run into big trouble.
 
-Unless you are sure about it, better to click NO and set up everything from the beginning
+Unless you are sure about it, it is better to click NO and set up everything from the beginning
 
 ## 5.2.- Name the session and select grid-type
 
 ### Select the Sesion NAME. 
-> [!WARNING]
+> [!Important]
 > IT IS CRUCIAL TO THE SYSTEM TO FOLLOW THE RULES. Follow this format only
-> If the folder doesn't match those rules it will be deleted in 5 days.
+> If the folder doesn't match those rules, it will be deleted in 5 days, or it will not be associated with ATLAS on folder in the Backup
 ### DATE: 2025_02_11
 ### USER-NAME: User-Surname (Normal -)
 ### SESSION_ID: 00000
@@ -124,13 +140,14 @@ Unless you are sure about it, better to click NO and set up everything from the 
 > [!NOTE]
 > Another window (CryoFlow webpage) will appear
 
-> [!WARNING]
+> [!important]
 > Follow the rules. Otherwise, everything will be cumbersome. 
 ## 6.1.- FOLDER: Every user or project could have their own. Also, 
 DATA_USER_ID could be used. Just erase _DATA_#
 
 ![image](https://github.com/user-attachments/assets/5b45fccd-9df8-4720-a9be-d22416cd9f6f)
-Click OK
+
+Click `OK`
 
 ## 6.2.- WORKFLOW
 Click on Single Particle with Processing
@@ -193,18 +210,18 @@ Eucentrycity must be done.
 > Go to Stage in UI menu and move 10000 minus 
 ![image](https://github.com/user-attachments/assets/6437764a-4107-4d97-a338-71742ee14007)
 
-## 8.1.- Move to the first square with Previus and NExt square icons. Visualize this on the down left part of the screen
+## 8.1.- Move to the first square with Previous and Next square icons. Visualize this on the down left part of the screen
 ![image](https://github.com/user-attachments/assets/b86461c5-556a-4a3d-9a88-8a549a5690a3)
 
 ## 8.2.- Click on Eucentricity.
-If everything works ok the image of the square will appear and the Z must be in green and around -100 +- 50
+If everything works ok, the image of the square will appear, and the Z must be in green and around -100 +- 50
 
 ## 8.3.- Mark and select holes
-Click on `Meassure and Hole Size` button. Zoom to the two rings 
+Click on `Measure and Hole Size` button. Zoom to the two rings 
 
 ![image](https://github.com/user-attachments/assets/a2bd39ac-e804-4e43-bb50-938c8a482a11)![image](https://github.com/user-attachments/assets/837c2af9-6ea7-4975-b63e-25b06b0b7efd)
 
-> [!WARNING]
+> [!Caution]
 > Fit to the holes in orthogonal, not diagonal.
 
 > * Click on the `loupe` to find holes
