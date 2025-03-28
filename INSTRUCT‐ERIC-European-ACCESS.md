@@ -1,3 +1,4 @@
+
 # INSTRUCT-ERIC European ACCESS
 
 ## 1.  Create an account in ARIA
@@ -9,6 +10,8 @@
 ## 3.  Login :D and Request Access.
 ## 4.  Begin a new proposal
 ## 5.  Select what you want to apply for
+
+![image](https://github.com/user-attachments/assets/5a1c1be0-46ec-4c73-9cc2-4e2a5c42d049)
 
     *   3D Structural
         Analysis
@@ -27,6 +30,9 @@
     *   Nanobody Discovery
     *   Protein Production
 ## 6.  In the next step you should select the next option:
+
+![image](https://github.com/user-attachments/assets/6b713f28-9e11-414b-8201-0dce6caaeaeb)
+
 
     Electron Microscopy and Cryo-CLEM, CNB-CSIC, Madrid, Spain
 
