@@ -13,7 +13,7 @@
 ## 6. User Guides  
 - [6.1 Constant Data from our Microscopes](https://github.com/fjchichon/Guides/wiki/Constant-DATA-from-our-microscopes)  
 - [6.2 Standard Data Acquisition](https://github.com/fjchichon/Guides/wiki/Standard-Data-Acquisition-Session-on-TalosActica)  
-- [6.3 Galileo System](https://github.com/fjchichon/Guides/wiki/GALILEO%E2%80%90SYSTEM-Guia-de-usuarios)  
+- [6.3 Galileo System]()  
 
 ## 7. [Facility Policy](https://github.com/fjchichon/Guides/wiki/CryoEM--Policy)  
 
