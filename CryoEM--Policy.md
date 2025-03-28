@@ -6,7 +6,7 @@ Users who have utilized the resources of the **cryoEM-CSIC Facility** must ackno
 
 > *We acknowledge the Severo Ochoa program and "FACILITY Local Contact" for their support.*
 
-Additionally, if the service was used under the **ISTRUCT-ERIC program**, users must explicitly mention it in the acknowledgments, including the **PID of the project(s) used**.
+Additionally, if the service was used under the **_INSTRUCT-ERIC_ program**, users must explicitly mention it in the acknowledgments, including the **PID of the project(s) used**.
 
 To support the facility's reporting requirements, users are kindly requested to inform the facility of any **publications in journals or conferences** where these acknowledgments appear. This helps us compile success reports that are required annually.
 
