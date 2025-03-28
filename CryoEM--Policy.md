@@ -1,6 +1,6 @@
 # Cryo-Microscopy Service Policy
 
-1. ## Acknowledgment Policy
+## 1. Acknowledgment Policy
 
 Users who have utilized the resources of the **cryoEM-CSIC Facility** must acknowledge the facility in their publications. The suggested acknowledgment text is:
 
@@ -12,7 +12,7 @@ To support the facility's reporting requirements, users are kindly requested to 
 
 
 
-2. ## Sample Handling Policy
+## 2.  Sample Handling Policy
 
 2.1. **Raw samples or test tubes** will be discarded after **one week**. Users are responsible for their samples from the moment they are generated.
 
@@ -24,7 +24,7 @@ To support the facility's reporting requirements, users are kindly requested to 
 
 2.5. **Users are responsible for arranging the shipment of vitrified grids** to other facilities.
 
-3. ## Data Management and Retention
+## 3. Data Management and Retention
 
 To optimize storage resources and ensure an efficient workflow, the following data management and retention rules are established:
 
@@ -37,7 +37,7 @@ To optimize storage resources and ensure an efficient workflow, the following da
 3.3. **Raw data backup retention:**
    - Raw data will be stored in the backup system for a maximum of **3 months**.
 
-4. ## Data Format
+## 4. Data Format
 
 Users are encouraged to acquire data in **TIFF** format instead of **EER**, due to the significant reduction in storage space without a substantial loss in data quality:
 
@@ -46,7 +46,7 @@ Users are encouraged to acquire data in **TIFF** format instead of **EER**, due 
 
 While the EER format offers certain advantages, the quality difference compared to TIFF is minimal when considering the substantial storage savings. Therefore, unless in special cases, users are requested to acquire data in TIFF format. However, the final choice of format remains at the user's discretion.
 
-5.- ## Final Considerations
+## 5.- Final Considerations
 
 - Users are advised to manage their data within the established time limits to avoid automatic deletion.
 - Please discuss any special requests regarding storage or formats with the service administration team.
