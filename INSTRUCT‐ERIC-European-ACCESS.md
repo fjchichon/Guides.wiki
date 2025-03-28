@@ -1,12 +1,9 @@
-
+CryoEM CSIC from part of [Instruct Spain Node](https://instruct-eric.es/). Then Spanish and European laboratories can acess our Facility
 # INSTRUCT-ERIC European ACCESS
 
-## 1.  Create an account in ARIA
+## 1.  Create an account in [ARIA](https://auth.aria.services/auth/realms/ARIA/protocol/openid-connect/auth?state=8929bffb33d4364cb42d506485ea6199&scope=openid%20account%20roles&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Finstruct-eric.org%2Fapi%2Fkeycloak%2Fv1%2Fauthorise%2F&client_id=instructeric)
 
-    [https://instruct-eric.eu/register/?t=instructeric](https://instruct-eric.eu/register/?t=instructeric)
-## 2.  Go to Instruct webpage:
-
-    [https://instruct-eric.eu/](https://instruct-eric.eu/)
+## 2.  Go to [INSTRUC-ERIC](https://instruct-eric.org/) webpage:
 ## 3.  Login :D and Request Access.
 ## 4.  Begin a new proposal
 ## 5.  Select what you want to apply for
@@ -40,9 +37,8 @@
 
     in instruct
 
-    Here you can find all information about our services:
+    Here you can find all information about our [services](https://instruct-eric.org/platform/electron-microscopy-and-cryo-clem-cnb-csicmadrid- spain/):
 
-    [https://instruct-eric.org/platform/electron-microscopy-and-cryo-clem-cnb-csic-madrid-spain/](https://instruct-eric.org/platform/electron-microscopy-and-cryo-clem-cnb-csic-madrid-spain/)
 ## 7.  When you have chosen the type of access, you have two options:
 
     *   Save and add another: If you want add Image Processing or another Instruct service.
