@@ -1,8 +1,5 @@
 # Welcome to CryoEM-CSIC Facility WIKI
 
-
-# Home - CryoEM-CSIC Facility  
-
 ## 1. [Portfolio](https://github.com/fjchichon/Guides/wiki/PORTFOLIO)  
 
 ## 2. [European Access](https://github.com/fjchichon/Guides/wiki/INSTRUCT%E2%80%90ERIC-European-ACCESS)
