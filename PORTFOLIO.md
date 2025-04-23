@@ -48,7 +48,7 @@
 
 ## 5. CryoEM Screening and Dataset Acquisition
 **Microscope:** Talos Arctica (200kV) with Falcon 4i  
-**Description:** CryoEM system for grid screening and dataset acquisition. Users can visualize a set of grids via cryo-electron microscopy. A single 24-hour session allows screening of up to 12 grids, with the option to set up a Multigrid Acquisition Session using two or three grids. At 13:00 screening must be finished if a standard overnight (O/N) acquisition is demanded. This acquisition can produce between 6000 and 7000 movies. Using two grids results in two datasets of approximately 3000 to 4000 movies per grid. (Check CryoEM Policy) for sample and data management and retention.  
+**Description:** CryoEM system for grid screening and dataset acquisition. Users can visualize a set of grids via cryo-electron microscopy. A single 24-hour session allows screening of up to 12 grids, with the option to set up a Multigrid Acquisition Session using two or three grids. At 13:00 screening must be finished if a standard overnight (O/N) acquisition is demanded. This acquisition can produce between 6000 and 7000 movies. Using two grids results in two datasets of approximately 3000 to 4000 movies per grid. (Check  [Facility Policy](https://github.com/fjchichon/Guides/wiki/CryoEM--Policy)) for data management and retention.  
 
 ### Applications:
 - Screening and dataset acquisition for CryoEM structural studies.
@@ -59,7 +59,7 @@
 
 ## 6. CryoEM Dataset Acquisition
 **Microscope:** Talos Arctica (200kV) with Falcon 4i  
-**Description:** High-resolution CryoEM dataset acquisition system. Users can screen up to 4 grids and set up a high-resolution dataset acquisition. A typical session can produce between 6000 and 9000 movies. Our results with apoferritin and the Talos system currently achieve a resolution below 2 Å.  
+**Description:** High-resolution CryoEM dataset acquisition system. Users can screen up to 4 grids and set up a high-resolution dataset acquisition. A typical session can produce between 6000 and 9000 movies. Our results with apoferritin and the Talos system currently achieve a resolution below 2 Å. (Check  [Facility Policy](https://github.com/fjchichon/Guides/wiki/CryoEM--Policy)) for data management and retention.   
 
 ### Applications:
 - High-resolution structural studies using CryoEM.
@@ -70,7 +70,7 @@
 
 ## 7. CryoEM Data Processing and Analysis
 **Software:** ThermoFisher cryoFlow & Scipion  
-**Description:** Integrated CryoEM data processing workflow. The facility provides users with the capability to align movies using ThermoFisher cryoFlow. If the sample is suited for automatic picking, 2D and 3D processing can be programmed for fast screening of structures. Standard electron microscopy image processing is conducted using Scipion.  
+**Description:** Integrated CryoEM data processing workflow. The facility provides users with the capability to align movies using ThermoFisher cryoFlow. If the sample is suited for automatic picking, 2D and 3D processing can be programmed for fast screening of structures. Standard electron microscopy image processing is conducted using Scipion. Service relies on machine availability, is automatic, and unattended. 
 
 ### Applications:
 - Automated movie alignment for high-throughput processing.
@@ -93,7 +93,7 @@
 
 ## 9. Automatic Reconstruction of Tilt-Series
 **Software:** ThermoFisher cryoFlow & Scipion Tomography  
-**Description:** Automated workflow for tilt-series alignment and reconstruction. Both ThermoFisher cryoFlow and Scipion Tomography allow users to align and reconstruct data immediately, enabling fast analysis without requiring extensive knowledge of tomography reconstruction techniques. This minimizes processing time and maximizes efficiency.  
+**Description:** Automated workflow for tilt-series alignment and reconstruction. Both ThermoFisher cryoFlow and Scipion Tomography allow users to align and reconstruct data immediately, enabling fast analysis without requiring extensive knowledge of tomography reconstruction techniques. This minimizes processing time and maximizes efficiency. (Check  [Facility Policy](https://github.com/fjchichon/Guides/wiki/CryoEM--Policy)) for data management and retention.    
 
 ### Applications:
 - Automated reconstruction of tilt-series for cryo-electron tomography.
@@ -113,7 +113,7 @@
 
 ---
 
-## 11. Cell and Tissue Vitrification
+## 10. Cell and Tissue Vitrification
 **Equipment:** High-Pressure Freezing Device (Leica ICE)  
 **Description:** Monolayer cell lines can grow over gold EM grids and be vitrified by plunge freezing for EM visualization. Suspension cell lines, viruses, or large nanoparticles can also be deposited and fixed on EM grids. However, tissues and thicker samples require a different approach. To address this, we use a high-pressure freezing device (Leica ICE), which ensures optimal vitrification of thick samples.  
 
