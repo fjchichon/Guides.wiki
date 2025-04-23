@@ -4,7 +4,8 @@
 </h1>
 
 
- 
+> [!NOTE]
+> Plan a meeting contacting with [cryoemcsic_facility@cnb.csic.es](mailto:cryoemcsic_facility@cnb.csic.es) to talk about your sample: concentration, buffer, behavior, volume needed… previous to send the sample
 
 > [!TIP]
 > Send enough samples for the previous negative staining process and vitrification. 
@@ -41,18 +42,15 @@ This guide provides the necessary steps to prepare samples at **room temperature
 > All hazardous samples must comply with the safety regulations and must include documentation for safe handling and disposal.
 
 ## 2. Transfer frozen samples
-### 2.1 Samples to be Shipped at 4°C (Ice)
 
-- **Packaging**: Place samples in a sealed container to prevent moisture ingress and label them as "Keep at 4°C".
-- **Cooling Method**: Use an adequate amount of ice to keep the samples at a stable temperature of 4°C during transit.
-- **Insulation**: Pack the samples in a styrofoam container or insulated box to maintain a stable temperature.
-- **Duration**: For longer shipping times, check the amount of ice required to ensure temperature consistency upon arrival.
-> [!WARNING]
-> Ensure samples are **not in direct contact** with ice to avoid water contamination. Place samples in a sealed bag or waterproof container.
+### 2.1. Labeling and Documentation
+
+- **Tube Labels**: As with room temperature samples, clearly label each tube with the sample name, concentration, and any additional relevant details.
+- **Hazard Labels**: If the samples contain **chemical** or **biological hazards**, add appropriate labeling and hazard symbols.
+- **Documentation**: Include documentation specifying the temperature requirements (4°C or -20°C), and any handling instructions.
 
 > [!NOTE]
 >  Users must take care of their delivery, both in the preparation, financing, and return of the container if necessary.
-
 
 ### 2.2. Samples to be Shipped at -20°C (Dry Ice)
 
@@ -64,11 +62,14 @@ This guide provides the necessary steps to prepare samples at **room temperature
 > [!WARNING]
 > **Do not seal** small containers with dry ice tightly. Use vented containers or leave a slight opening to avoid gas buildup.
 
-### 2.3. Labeling and Documentation
+### 2.3 Samples to be Shipped at 4°C (Ice)
 
-- **Tube Labels**: As with room temperature samples, clearly label each tube with the sample name, concentration, and any additional relevant details.
-- **Hazard Labels**: If the samples contain **chemical** or **biological hazards**, add appropriate labeling and hazard symbols.
-- **Documentation**: Include documentation specifying the temperature requirements (4°C or -20°C), and any handling instructions.
+- **Packaging**: Place samples in a sealed container to prevent moisture ingress and label them as "Keep at 4°C".
+- **Cooling Method**: Use an adequate amount of ice to keep the samples at a stable temperature of 4°C during transit.
+- **Insulation**: Pack the samples in a styrofoam container or insulated box to maintain a stable temperature.
+- **Duration**: For longer shipping times, check the amount of ice required to ensure temperature consistency upon arrival.
+> [!WARNING]
+> Ensure samples are **not in direct contact** with ice to avoid water contamination. Place samples in a sealed bag or waterproof container.
 
 > [!NOTE]
 >  Users must take care of their delivery, both in the preparation, financing, and return of the container if necessary.
