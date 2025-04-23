@@ -32,5 +32,5 @@ Here you can find all information about our <a href="https://instruct-eric.org/p
 *   Samples are recommended to be sent in several aliquots of 20 μL (final volume of 100-300 μL)
 *   The buffer of each sample must be sent (5-10 ml)
 *   Minimum recommended protein concentration is 1 mg/ml
-*   Any doubt can be addressed to: <cryoemcsic_facility@cnb.csic.es>
+*  ### Contact Cryoem Facility personnel before submitting a proposal. It can be addressed to: <cryoemcsic_facility@cnb.csic.es>
 *   Specify in your proposal the technique you are applying for, and take into account that you can get 1 or 2 days' access. 
