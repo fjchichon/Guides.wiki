@@ -25,8 +25,8 @@
 ---
 
 ## 3. CryoEM Sample Vitrification
-**Equipment:** Vitrobot Mark IV  
-**Description:** Cryo-electron microscopy (CryoEM) sample vitrification system. In the facility, we can test a variety of grid types to analyze the behavior of different particles, including liposomes, viruses, proteins, complexes, and nanoparticles.  
+**Equipment:** Vitrobot Mark IV, Leica GP 2, Leica EM CPC & Leica ICE for high-pressure freezing  
+**Description:** Cryo-electron microscopy (CryoEM) sample vitrification system. In the facility, we can test a variety of grid types to analyze the behavior of different particles, including liposomes, viruses, proteins, complexes, and nanoparticles. For cells, tissues, and thick samples, the HPF Leica ICE device will produce better vitrification than plunge freezing.
 
 ### Applications:
 - Optimization of grid preparation for CryoEM.
@@ -48,7 +48,7 @@
 
 ## 5. CryoEM Screening and Dataset Acquisition
 **Microscope:** Talos Arctica (200kV) with Falcon 4i  
-**Description:** CryoEM system for grid screening and dataset acquisition. Users can visualize a set of grids via cryo-electron microscopy. A single 24-hour session allows screening of up to 8 grids, with the option to set up a Multigrid Acquisition Session using two or three grids. A standard overnight (O/N) acquisition can produce between 6000 and 7000 movies. Using two grids, this results in two datasets of approximately 3000 to 4000 movies per grid.  
+**Description:** CryoEM system for grid screening and dataset acquisition. Users can visualize a set of grids via cryo-electron microscopy. A single 24-hour session allows screening of up to 12 grids, with the option to set up a Multigrid Acquisition Session using two or three grids. At 13:00 screening must be finished if a standard overnight (O/N) acquisition is demanded. This acquisition can produce between 6000 and 7000 movies. Using two grids results in two datasets of approximately 3000 to 4000 movies per grid. (Check CryoEM Policy) for sample and data management and retention.  
 
 ### Applications:
 - Screening and dataset acquisition for CryoEM structural studies.
