@@ -1,6 +1,10 @@
 
 # User Guide for Starting Data Transfer
+## [through secure rsync](#how-to-download-data-using-rsync)
+## [using IRODS (NEW)](#how-to-download-data-using-irods)
 
+
+# How to Download Data Using _rsync_
 We will need a file from the computer where you plan to store the data to initiate the data transfer.
 
 ## 1. From a Linux or MAC machine, in the user’s home folder:
@@ -53,7 +57,7 @@ If an error appears or a password prompt occurs:
 
  > edit the script and add `--exclude project` if you only want to copy the RawData
 
-# How to Download Data from CNB-CSIC Using iRODS
+# How to Download Data Using iRODS
 
 ## **Requirements**
 
