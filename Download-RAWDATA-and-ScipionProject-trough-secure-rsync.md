@@ -53,14 +53,89 @@ If an error appears or a password prompt occurs:
 
  > edit the script and add `--exclude project` if you only want to copy the RawData
 
-## DOWNLOAD WITH IRODS
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1438a5c4-7fff-6133-d5ce-03c9b618506e"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:17pt;font-family:'Red Hat Text',sans-serif;color:#76a5af;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">How to download data from CNB-CSIC using iRODS</span></p><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:13pt;font-family:'Red Hat Text',sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Requirements</span></p><br /><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:11pt;font-family:'Red Hat Text',sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:11pt;font-family:'Red Hat Text',sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Ports 1247 and 20000-20199 should be opened to outgoing TCP traffic.</span></p></li><li dir="ltr" style="list-style-type:decimal;font-size:11pt;font-family:'Red Hat Text',sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:11pt;font-family:'Red Hat Text',sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Python should be installed.</span></p></li><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:lower-alpha;font-size:11pt;font-family:'Red Hat Text',sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="2"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:11pt;font-family:'Red Hat Text',sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Linux users:</span></p></li></ol></ol><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:'Red Hat Text',sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: 72pt;" aria-level="1"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:11pt;font-family:'Red Hat Text',sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Debian-based systems:</span></p></li></ul><br /><div dir="ltr" style="margin-left:109pt;" align="left">
-apt updateapt install python3apt install python3-pip
---
+# How to Download Data from CNB-CSIC Using iRODS
+
+## **Requirements**
+
+- **Network:**  
+  - Open outgoing TCP ports: **1247** and **20000-20199**
+- **Python:**  
+  - Python must be installed
+
+### **Linux Users**
+
+#### Debian-based systems:
+```bash
+apt update
+apt install python3
+apt install python3-pip
+```
+
+#### Red Hat-based systems:
+```bash
+dnf check-update
+dnf install python3
+dnf install python3-pip
+```
+
+### **Windows Users**
+
+- Download the latest Python installer from [[python.org](https://www.python.org/downloads/windows/)](https://www.python.org/downloads/windows/).
+- Run the installer and **ensure you select "Add python.exe to PATH"** before clicking "Install now".
+
+---
+
+## **Instructions**
+
+### **Linux Users**
+
+1. Open a bash terminal.
+2. Execute the command provided by the facility operator. It will look like this:
+
+    ```bash
+    curl -sSfL "https://raw.githubusercontent.com/FragmentScreen/fandanGO-cryoem-cnb/main/cryoemcnb/utils/irods_fetch_unix.sh" | bash -s -- --host "hilbert-cuatro.cnb.csic.es" --collection "/cnbZone/home/anonymous/acquisition_name" --ticket "xxxxxxxxxxxxxxx"
+    ```
+
+    - Replace `/cnbZone/home/anonymous/acquisition_name` and `xxxxxxxxxxxxxxx` with your assigned collection path and ticket.
+
+---
+
+### **Windows Users**
+
+1. Open a PowerShell terminal.
+2. Execute the command provided by the facility operator. It will look like this:
+
+    ```powershell
+    $scriptPath = "$(Get-Location)\irods_fetch_win.ps1";
+    (Invoke-WebRequest -UseBasicParsing "https://raw.githubusercontent.com/FragmentScreen/fandanGO-cryoem-cnb/refs/heads/main/cryoemcnb/utils/irods_fetch_win.ps1").Content | Out-File $scriptPath -Encoding UTF8;
+    & powershell -ExecutionPolicy Bypass -File $scriptPath --host "hilbert-cuatro.cnb.csic.es" --collection "/cnbZone/home/anonymous/acquisition_name" --ticket "xxxxxxxxxxxxxxx";
+    Remove-Item $scriptPath
+    ```
+
+    - Replace `/cnbZone/home/anonymous/acquisition_name` and `xxxxxxxxxxxxxxx` with your assigned collection path and ticket.
+
+---
+
+> **Note:**  
+> iRODS (Integrated Rule-Oriented Data System) is a scalable, open-source data management system used for organizing, sharing, and preserving large datasets, supporting flexible workflows and user-defined rules[[6](https://www.archives.gov/applied-research/software-downloads/irods.html)][[10](https://irods.org/)].  
+>  
+> If you have any issues, ensure your firewall allows the required ports and that Python is correctly installed.
+
+Citations:
+[1] https://euangoddard.github.io/clipboard2markdown/
+[2] https://www.reddit.com/r/ObsidianMD/comments/10itk7m/converting_other_file_types_to_markdown_how_to/
+[3] https://www.markdownguide.org/getting-started/
+[4] https://www.rich-text-to-markdown.com/
+[5] https://codebeautify.org/html-to-markdown
+[6] https://www.archives.gov/applied-research/software-downloads/irods.html
+[7] https://rdm-docs.icts.kuleuven.be/mango/clients/python_client.html
+[8] https://irods.org/uploads/2012/08/irods-admin.pdf
+[9] https://tabletomarkdown.com/convert-spreadsheet-to-markdown/
+[10] https://irods.org/
+[11] https://docs.vscentrum.be/data/tier1data/clients/python_client.html
+
+---
+Respuesta de Perplexity: [pplx.ai/share](https://www.perplexity.ai/search/pplx.ai/share)
 
 
-</div><br /></b><!--EndFragment-->
-</body>
-</html>
+
