@@ -8,7 +8,7 @@
 
 ## 4. [How to Send Samples](https://github.com/fjchichon/Guides/wiki/How-to-send-Samples-to-CryoEM-CSIC-Facility)  
 
-## 5. [Download Data](https://github.com/fjchichon/Guides/wiki/Download-RAWDATA-and-ScipionProject-trough-secure-rsync)  
+## 5. [Download Data](https://github.com/fjchichon/Guides/wiki/Download-RAWDATA-and-ScipionProject)  
 
 ## 6. User Guides  
 - [6.1 Constant Data from our Microscopes](https://github.com/fjchichon/Guides/wiki/Constant-DATA-from-our-microscopes)  
