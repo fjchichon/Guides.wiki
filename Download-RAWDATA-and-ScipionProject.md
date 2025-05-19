@@ -26,17 +26,23 @@ Once we receive your file, we’ll prepare the transfer on our end. You will be 
 
 We will send you a **Python** script as this **_remoteTransfer_DATE_USER_ID.py_**. 
 
-📝 **Note**:  Normally, the script will be sent via link to avoid mail filters. 
+📝 **Note**: Normally, the script is sent attached to a email. The .py extension could create problems with filters. Be sure Python is active in your machine
 
-
-The script contains a recursive secure rsync `rsync --progress -rlktvvv --exclude tmp -e 'ssh -p 22' cryoem@hilbert-cuatro.cnb.csic.es:.`
+The script contains a recursive secure rsync `rsync --progress -rlktvvv --exclude tmp -e 'ssh -p 2222' cryoem@hilbert-cuatro.cnb.csic.es:.`
 
 ## 4. Executing the Script
 
-   4.1 Provide executable permissions to the script and run it.
+   4.1 Save the script directly in the folder where you want to download the data.
 
-   `chmod +x script.py `
-   `./script.py `
+💡 **Tip** You can use an external HDD by plugging it into your machine and running the script.
+
+   4.2 Change script permissions:
+
+   `chmod +x **_remoteTransfer_DATE_USER_ID.py_** `
+
+   4.3 Run the script
+
+   `./**_remoteTransfer_DATE_USER_ID.py_** `
 
 
 ## 5. Troubleshooting
@@ -49,7 +55,7 @@ If an error appears or a password prompt occurs:
 
 ## 6. Tips
 
-   💡 **Tip** You can use an external HDD by plugging it into your machine and running the script.
+   
 
    💡 **Tip** Reading the script, you will notice that it downloads **RAW-DATA** and the **Scipion Project** separately.
 
