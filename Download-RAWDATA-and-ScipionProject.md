@@ -26,7 +26,8 @@ Once we receive your file, we’ll prepare the transfer on our end. You will be 
 
 We will send you a **Python** script as this **_remoteTransfer_DATE_USER_ID.py_**. 
 
-📝 **Note**: Normally, the script is sent attached to a email. The .py extension could create problems with filters. Be sure Python is active in your machine
+> [!NOTE]
+> Normally, the script is sent attached to a email. The .py extension could create problems with filters. Be sure Python is active in your machine
 
 The script contains a recursive secure rsync `rsync --progress -rlktvvv --exclude tmp -e 'ssh -p 2222' cryoem@hilbert-cuatro.cnb.csic.es:.`
 
@@ -38,11 +39,11 @@ The script contains a recursive secure rsync `rsync --progress -rlktvvv --exclud
 
    4.2 Change script permissions:
 
-   `chmod +x **_remoteTransfer_DATE_USER_ID.py_** `
+   `chmod +x remoteTransfer_DATE_USER_ID.py `
 
    4.3 Run the script
 
-   `./**_remoteTransfer_DATE_USER_ID.py_** `
+   `./remoteTransfer_DATE_USER_ID.py `
 
 
 ## 5. Troubleshooting
