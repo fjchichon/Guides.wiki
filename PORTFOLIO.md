@@ -25,8 +25,8 @@
 ---
 
 ## 3. CryoEM Sample Vitrification
-**Equipment:** Vitrobot Mark IV, Leica GP 2, Leica EM CPC & Leica ICE for high-pressure freezing  
-**Description:** Cryo-electron microscopy (CryoEM) sample vitrification system. In the facility, we can test a variety of grid types to analyze the behavior of different particles, including liposomes, viruses, proteins, complexes, and nanoparticles. For cells, tissues, and thick samples, the HPF Leica ICE device will produce better vitrification than plunge freezing.
+**Equipment:** Vitrobot Mark IV  
+**Description:** Cryo-electron microscopy (CryoEM) sample vitrification system. In the facility, we can test a variety of grid types to analyze the behavior of different particles, including liposomes, viruses, proteins, complexes, and nanoparticles.  
 
 ### Applications:
 - Optimization of grid preparation for CryoEM.
@@ -48,7 +48,7 @@
 
 ## 5. CryoEM Screening and Dataset Acquisition
 **Microscope:** Talos Arctica (200kV) with Falcon 4i  
-**Description:** CryoEM system for grid screening and dataset acquisition. Users can visualize a set of grids via cryo-electron microscopy. A single 24-hour session allows screening of up to 12 grids, with the option to set up a Multigrid Acquisition Session using two or three grids. At 13:00 screening must be finished if a standard overnight (O/N) acquisition is demanded. This acquisition can produce between 6000 and 7000 movies. Using two grids results in two datasets of approximately 3000 to 4000 movies per grid. (Check  [Facility Policy](https://github.com/fjchichon/Guides/wiki/CryoEM--Policy)) for data management and retention.  
+**Description:** CryoEM system for grid screening and dataset acquisition. Users can visualize a set of grids via cryo-electron microscopy. A single 24-hour session allows screening of up to 8 grids, with the option to set up a Multigrid Acquisition Session using two or three grids. A standard overnight (O/N) acquisition can produce between 6000 and 7000 movies. Using two grids, this results in two datasets of approximately 3000 to 4000 movies per grid.  
 
 ### Applications:
 - Screening and dataset acquisition for CryoEM structural studies.
@@ -59,7 +59,7 @@
 
 ## 6. CryoEM Dataset Acquisition
 **Microscope:** Talos Arctica (200kV) with Falcon 4i  
-**Description:** High-resolution CryoEM dataset acquisition system. Users can screen up to 4 grids and set up a high-resolution dataset acquisition. A typical session can produce between 6000 and 9000 movies. Our results with apoferritin and the Talos system currently achieve a resolution below 2 Å. (Check  [Facility Policy](https://github.com/fjchichon/Guides/wiki/CryoEM--Policy)) for data management and retention.   
+**Description:** High-resolution CryoEM dataset acquisition system. Users can screen up to 4 grids and set up a high-resolution dataset acquisition. A typical session can produce between 6000 and 9000 movies. Our results with apoferritin and the Talos system currently achieve a resolution below 2 Å.  
 
 ### Applications:
 - High-resolution structural studies using CryoEM.
@@ -70,7 +70,7 @@
 
 ## 7. CryoEM Data Processing and Analysis
 **Software:** ThermoFisher cryoFlow & Scipion  
-**Description:** Integrated CryoEM data processing workflow. The facility provides users with the capability to align movies using ThermoFisher cryoFlow. If the sample is suited for automatic picking, 2D and 3D processing can be programmed for fast screening of structures. Standard electron microscopy image processing is conducted using Scipion. Service relies on machine availability, is automatic, and unattended. 
+**Description:** Integrated CryoEM data processing workflow. The facility provides users with the capability to align movies using ThermoFisher cryoFlow. If the sample is suited for automatic picking, 2D and 3D processing can be programmed for fast screening of structures. Standard electron microscopy image processing is conducted using Scipion.  
 
 ### Applications:
 - Automated movie alignment for high-throughput processing.
@@ -93,7 +93,7 @@
 
 ## 9. Automatic Reconstruction of Tilt-Series
 **Software:** ThermoFisher cryoFlow & Scipion Tomography  
-**Description:** Automated workflow for tilt-series alignment and reconstruction. Both ThermoFisher cryoFlow and Scipion Tomography allow users to align and reconstruct data immediately, enabling fast analysis without requiring extensive knowledge of tomography reconstruction techniques. This minimizes processing time and maximizes efficiency. (Check  [Facility Policy](https://github.com/fjchichon/Guides/wiki/CryoEM--Policy)) for data management and retention.    
+**Description:** Automated workflow for tilt-series alignment and reconstruction. Both ThermoFisher cryoFlow and Scipion Tomography allow users to align and reconstruct data immediately, enabling fast analysis without requiring extensive knowledge of tomography reconstruction techniques. This minimizes processing time and maximizes efficiency.  
 
 ### Applications:
 - Automated reconstruction of tilt-series for cryo-electron tomography.
@@ -124,5 +124,66 @@
 
 ---
 
-*You can send me more techniques and equipment, and I will continue organizing them in this document.*
+## 12. Volume Imaging with FIB-SEM (Plastic Blocks)
+**Microscope:** ZEISS Crossbeam 550 with Leica Stage  
+**Description:** Volume imaging of plastic blocks (Epon and Lowicryl) using focused ion beam-scanning electron microscopy (FIB-SEM). Provides cellular resolution (~10 nm). In a single day, volumes of approximately 10 µm wide and several µm deep can be acquired.  
 
+### Applications:
+- High-resolution volumetric imaging of resin-embedded biological samples.
+- 3D reconstruction of subcellular structures.
+- Detailed cellular architecture analysis.
+
+---
+
+## 13. Volume Imaging of Vitrified Tissue
+**Microscope:** ZEISS Crossbeam 550 with Leica Stage  
+**Description:** Volume imaging of vitrified tissue (as prepared in Section 11) using FIB-SEM. Achieves similar resolution (~10 nm), though with slightly lower contrast and slower data acquisition compared to plastic blocks.  
+
+### Applications:
+- 3D imaging of vitrified biological tissues.
+- Structural analysis of cryo-preserved thick samples.
+- Complementary technique to plastic block imaging for cryo studies.
+
+---
+
+## 14. Cryo-Lamella Generation
+**Microscope:** ZEISS Crossbeam 550 with Leica Stage  
+**Description:** Lamella generation from cryo-fixed samples on grids, using the same FIB-SEM system described in Sections 12 and 13. Samples are vitrified either by plunge freezing or high-pressure freezing using the waffle method.  
+
+### Applications:
+- Preparation of thin lamellae for cryo-electron tomography or cryoEM.
+- Site-specific thinning of vitrified biological material.
+- Enabling high-resolution imaging of internal cellular structures.
+
+---
+
+## 15. Cryo-Lift-Out
+**Microscope:** ZEISS Crossbeam 550 with Leica Stage and Kleindiek Microgripper  
+**Description:** Using the same FIB-SEM system, equipped with a Kleindiek micromanipulator, it is possible to extract a small lamella from a vitrified or plastic block and transfer it to a dedicated grid for cryo-electron tomography (as described in Section 8).  
+
+### Applications:
+- Cryo-lift-out from thick samples or blocks.
+- Transfer of lamellae for tomography analysis.
+- Targeted sample preparation for 3D electron microscopy.
+
+---
+
+## 16. Electron Diffraction / MicroED
+**Microscope:** Talos Arctica  
+**Description:** This technique captures electron diffraction patterns from crystals, compounds, or proteins to determine their atomic structure. Particularly useful for samples that do not form crystals large enough for traditional X-ray diffraction.  
+
+### Applications:
+- Atomic structure determination of small crystals.
+- Structural studies of compounds not suitable for X-ray diffraction.
+- Complementary technique to X-ray crystallography.
+
+---
+
+## 17. Correlative Approach
+**Equipment:** Combination of Cryo-Light Microscopy (Section 10), FIB-SEM, and TEM  
+**Description:** Correlative microscopy allows fluorescently labeled events to be localized and analyzed using a combination of cryo-light microscopy, FIB-SEM, and TEM techniques. This approach enables a detailed understanding of spatial and molecular organization within complex biological samples.  
+
+### Applications:
+- Multimodal imaging of labeled structures.
+- Integration of fluorescence, electron, and volume data.
+- Comprehensive structural and molecular analysis in situ.
