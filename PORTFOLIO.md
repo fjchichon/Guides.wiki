@@ -1,5 +1,9 @@
 # Techniques and Equipment Portfolio
 
+![image](https://github.com/user-attachments/assets/130b377d-25a8-4357-8b37-c1132151d1a5)
+
+
+
 ## 1. Negative Staining
 **Microscope:** JEOL 1400 Flash  
 **Description:** Technique used for a quick inspection of sample quality before cryopreservation.  
