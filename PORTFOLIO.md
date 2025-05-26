@@ -113,7 +113,7 @@
 
 ---
 
-## 10. Cell and Tissue Vitrification
+## 11. Cell and Tissue Vitrification
 **Equipment:** High-Pressure Freezing Device (Leica ICE)  
 **Description:** Monolayer cell lines can grow over gold EM grids and be vitrified by plunge freezing for EM visualization. Suspension cell lines, viruses, or large nanoparticles can also be deposited and fixed on EM grids. However, tissues and thicker samples require a different approach. To address this, we use a high-pressure freezing device (Leica ICE), which ensures optimal vitrification of thick samples.  
 
