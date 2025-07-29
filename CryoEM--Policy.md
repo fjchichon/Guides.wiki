@@ -4,7 +4,7 @@
 
 Users who have utilized the resources of the **cryoEM-CSIC Facility** must acknowledge the facility in their publications. The suggested acknowledgment text is:
 
-> *We ackowledge "_Facility-Local Contact for the assistance in sample preparation and data acquisition. CryoEM Facility CNB-CSIC support was through the “Severo Ochoa” Programme for Centres of Excellence in R&D(CEX2023-001386-S)".*
+> *We ackowledge "-Facility-Local Contact-" for the assistance in sample preparation and data acquisition at CryoEM Facility CNB-CSIC through the “Severo Ochoa” Programme for Centres of Excellence in R&D(CEX2023-001386-S).*
 
 Additionally, if the service was used under the **_INSTRUCT-ERIC_ program**, users must explicitly mention it in the acknowledgments, including the **PID of the project(s) used**.
 
